@@ -10,4 +10,5 @@
 
 ## 📖 Documentation
 
+* **[☕️ MainActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
 * **[☕️ MapsFragment](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
