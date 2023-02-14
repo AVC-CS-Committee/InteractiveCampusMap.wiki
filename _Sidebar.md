@@ -5,4 +5,4 @@
 
 ## 🗺️ AVC Interactive Map
 
-* **[📁 File Structure](https://github.com/KallosP/AVCInteractiveMap/wiki)**
+* **[📁 File Structure](https://github.com/KallosP/AVCInteractiveMap/wiki/File-Structure)**
