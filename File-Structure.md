@@ -3,6 +3,7 @@
 * **[Overview](#overview)**
 * **[Java Directory](#java-directory)**
 * **[Res Directory](#res-directory)**
+* **[Android Manifest](#android-manifest)**
 
 ## Overview
 
@@ -119,3 +120,7 @@ values
 ### xml
 
 The `xml` directory contains some `.xml` files that can be used during the runtime of the app. This is currently not being used in the project.
+
+## Android Manifest
+
+`AndroidManifest.xml` is a crucial file that describes information about the app such as application name, permissions used, activities referenced, etc.
