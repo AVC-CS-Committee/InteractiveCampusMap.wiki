@@ -123,4 +123,4 @@ The `xml` directory contains some `.xml` files that can be used during the runti
 
 ## Android Manifest
 
-`AndroidManifest.xml` is a crucial file that describes information about the app such as application name, permissions used, activities referenced, etc.
+[`AndroidManifest.xml`](https://github.com/KallosP/AVCInteractiveMap/blob/master/app/src/main/AndroidManifest.xml) is a crucial file that describes information about the app such as application name, permissions used, activities referenced, etc.
