@@ -1,0 +1,54 @@
+# Setting up
+
+Welcome to the AVC Interactive Map Project! What we will do is:
+
+- Install the necessary tools
+- Clone the repository
+- Set up an Android Studio emulator
+- Build the project
+
+## Prerequisites
+
+- [Android Studio](https://developer.android.com/studio/install)
+- [Git](https://git-scm.com/)
+- [GitHub Desktop](https://desktop.github.com/) (optional but recommended)
+
+## Cloning the Repository
+
+After you have Git installed, you can clone the repository, which means to grab this project from GitHub to your local computer. 
+
+### Using the terminal:
+
+```shell
+# Create a directory for the project
+mkdir AVCInteractiveMap
+
+# Clone the repo into the directory
+git clone https://github.com/KallosP/AVCInteractiveMap.git AVCInteractiveMap
+```
+
+### Using GitHub Desktop:
+
+TODO
+
+## Setting up the Emulator
+
+To set up an emulator in Android Studio, navigate to `Tools` &rarr; `Device Manager`
+
+![Device Manager](https://i.imgur.com/M7iAQRW.png)
+
+In the Device Manager, click `Create Device` and choose any device with the highest API Level available for the device.
+
+![Create Device](https://i.imgur.com/iWutF02.png)
+
+After the system image has been downloaded, you can click `Finish` and the emulator is ready to use!
+
+## Build the Project
+
+Once a device has been either created or connected (depending if you are using the emualtor or a physical device), you can now build and run the project. To do so, press the green play button in the top right corner (shortcut is `Shift+F10`).
+
+![Build Project](https://i.imgur.com/jUjUygZ.png)
+
+## Summary
+
+You've successfuly set up the AVC Interactive Map and are now ready for development and testing! Check out the rest of the **[wiki](https://github.com/KallosP/AVCInteractiveMap/wiki)** to learn more about the file structure of the project, what each class does, and more!
