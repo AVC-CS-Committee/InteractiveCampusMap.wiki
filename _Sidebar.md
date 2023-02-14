@@ -7,3 +7,7 @@
 
 * **[📁 File Structure](https://github.com/KallosP/AVCInteractiveMap/wiki/File-Structure)**
 * **[🕰️ Project Timeline](https://github.com/KallosP/AVCInteractiveMap/wiki/Project-Timeline)**
+
+## 📖 Documentation
+
+* **[MapsFragment](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
