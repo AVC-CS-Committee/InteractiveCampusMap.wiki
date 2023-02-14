@@ -1,6 +1,6 @@
 # Setting up
 
-Welcome to the AVC Interactive Map Project! What we will do is:
+Welcome to the AVC Interactive Map Project! What we will do in this page is:
 
 - Install the necessary tools
 - Clone the repository
