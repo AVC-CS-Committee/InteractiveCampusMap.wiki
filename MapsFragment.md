@@ -2,191 +2,147 @@
 
 The MapsFragment class manages the Google Maps API. All the features that need to be added to the map go in this class. Whenever MainActivity executes, it automatically calls `getSupportFragmentManager()` which loads the code in this class. When this class is instantiated, `onCreateView()` is called. Once the view has been created, the `OnMapReadyCallback` callback is performed. The callback handles most of the logic for the map and is where implementations for new features should be written. 
 
-- [Fields](#fields)
-- [Methods](#methods)
-
-## Fields
-
-### Constants
-
-- `MAX_ZOOM`
-- `INITIAL_ZOOM`
-- `AVC_COORDS`
-
-### Markers
-
-- `parkingLotMarkers`
-- `classroomLocations`
-- `foodLocations`
-- `athleticLocations`
-- `resourceLocations`
-- `locations`
-
-### Locations API
-
-- `locationManager`
-- `currentLat`
-- `currentLong`
-- `REQUEST_CODE`
-- `mMap`
-- `previousCircle`
-- `mLocationRequest`
-- `enableCircleFilter`
-
-### Icons
-
-- `parkingMarkerIcon`
-- `classroomMarkerIcon`
-- `foodMarkerIcon`
-- `athleticsMarkerIcon`
-- `resourceMarkerIcon`
-- `markerIcon`
-- `centerMapButton`
-- `view`
-
-## Methods
-
-### onLocationChanged
+## onLocationChanged
 
 Updates the fields `currentLat` and `currentLong` whenever the user's location is changed.
 
-#### Parameters:
+### Parameters:
 
 - `Location location` 
     - User's current location
 
-#### Return value:
+### Return value:
 
 - none
 
-### onProviderEnabled
+## onProviderEnabled
 
-### onProviderDisabled
+## onProviderDisabled
 
-### enableCircleFilter
+## enableCircleFilter
 
-### enableParkingCalculator
+## enableParkingCalculator
 
 Calculates the nearest parking lot to the user's current location. 
 
 This is done by updating the user's current location, checking that the location is valid, calling `calculateNearestLot()` with the user's location, moving the map camera to the marker's location, and then displaying the marker's information window.
 
-#### Parameters:
+### Parameters:
 
 - none
 
-#### Return value:
+### Return value:
 
 - `true` if the user has a valid location
 - `false` if the user has an invalid location (or if location permissions are denied)
 
-### getCurrentLocation
+## getCurrentLocation
 
-### onRequestPermissionsResult
+## onRequestPermissionsResult
 
-### onCreateView
+## onCreateView
 
-### onViewCreated
+## onViewCreated
 
-### setMapStyle
+## setMapStyle
 
 Changes the theme of the map.
 
-#### Parameters:
+### Parameters:
 
 - `GoogleMap googleMap`
     - The current map object
 
-#### Return value:
+### Return value:
 
 - none
 
-### setMapBounds
+## setMapBounds
 
 Sets the map bounds.
 
-#### Parameters:
+### Parameters:
 
 - `GoogleMap googleMap`
     - The current map object
 
-#### Return value:
+### Return value:
 
 - none
 
-### moveMapCamera
+## moveMapCamera
 
 Moves the map camera to a specified location.
 
-#### Parameters:
+### Parameters:
 
 - `GoogleMap googleMap`
     - The current map object
 - `LatLng coords`
     - The specified coordinates to move the camera to
 
-#### Return value:
+### Return value:
 
 - none
 
-### parseJson
+## parseJson
 
 Parses the file `locations.json` and creates `Marker` and `MapLocation` objects to be used in the map.
 
-#### Parameters:
+### Parameters:
 
 - `GoogleMap googleMap`
     - The current map object
 
-#### Return value:
+### Return value:
 
 - none
 
-### calculateNearestLot
+## calculateNearestLot
 
 Calculates the nearest parking lot to the user's marker.
 
 The current implementation of this method still requires a marker object as a parameter, rather than the user's current location.
 
-#### Parameters:
+### Parameters:
 
 - `Marker newUserMarker`
     - The `Marker` object that represents the user's current location.
 
-#### Return value:
+### Return value:
 
 - `Pair<Integer, Double>`
     - The integer represents the index of the nearest lot to the user (index ranges from 0-17, representing Lot A1 to Lot F2).
     - The double represents the lot with the least distance to the user.
 
-### calculateMarkerDistance
+## calculateMarkerDistance
 
-### popupViewCreator
+## popupViewCreator
 
 Used to create a new popup within the `MapsFragment`. **(Deprecated)**
 
-#### Parameters:
+### Parameters:
 
 - `View popupView`
     - The `View` object of the popup
 - `View view`
     - The current `View`
 
-#### Return value:
+### Return value:
 
 - none
 
-### BitmapFromVector
+## BitmapFromVector
 
 Converts a vector `xml` or `svg` file into a `BitmapDescriptor`. This is used to create and use custom markers in the map.
 
-#### Parameters:
+### Parameters:
 
 - `Context context`
     - The current application `Context`
 - `int vectorResId`
     - The ID number of the vector
 
-#### Return value:
+### Return value:
 
 - `BitmapDescriptor`
