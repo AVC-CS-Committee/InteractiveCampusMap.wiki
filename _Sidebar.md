@@ -19,4 +19,8 @@
 * **[☕️ HelpActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/HelpActivity)**
 * **[☕️ HelpItems](https://github.com/KallosP/AVCInteractiveMap/wiki/HelpItems)**
 * **[☕️ MainActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/MainActivity)**
+* **[☕️ MapLocation](https://github.com/KallosP/AVCInteractiveMap/wiki/MapLocation)**
 * **[☕️ MapsFragment](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
+* **[☕️ Question](https://github.com/KallosP/AVCInteractiveMap/wiki/Question)**
+* **[☕️ RecyclerAdapter](https://github.com/KallosP/AVCInteractiveMap/wiki/RecyclerAdapter)**
+* **[☕️ TemplateMarkerDescriptions](https://github.com/KallosP/AVCInteractiveMap/wiki/TemplateMarkerDescriptions)**
