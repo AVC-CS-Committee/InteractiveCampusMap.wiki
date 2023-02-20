@@ -12,6 +12,7 @@ Welcome to the AVC Interactive Map Project! What we will do in this page is:
 - [Android Studio](https://developer.android.com/studio/install)
 - [Git](https://git-scm.com/)
 - [GitHub Desktop](https://desktop.github.com/) (optional but recommended)
+- [Google Maps API Key](https://developers.google.com/maps/documentation/android-sdk/get-api-key)
 
 ## Cloning the Repository
 
@@ -30,6 +31,12 @@ git clone https://github.com/KallosP/AVCInteractiveMap.git AVCInteractiveMap
 ### Using GitHub Desktop:
 
 TODO
+
+## Setting your API key
+
+Follow the [tutorial](https://developers.google.com/maps/documentation/android-sdk/get-api-key) to get your own API key. The API key is used to be able to use the map within the app. Once you have your API key, navigate to your `local.properties` file and create a variable called `MAPS_API_KEY`. Set the value of this variable to your API key (e.g. `MAPS_API_KEY="mykey"`).
+
+**IMPORTANT: NEVER reference your API key anywhere in the code. Your API key must go into your `local.properties` file!**
 
 ## Setting up the Emulator
 
