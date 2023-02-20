@@ -11,5 +11,6 @@
 ## 📖 Documentation
 
 * **[☕️ AboutUsPage](https://github.com/KallosP/AVCInteractiveMap/wiki/AboutUsPage)**
+* **[☕️ Constants](https://github.com/KallosP/AVCInteractiveMap/wiki/Constants)**
 * **[☕️ MainActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/MainActivity)**
 * **[☕️ MapsFragment](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
