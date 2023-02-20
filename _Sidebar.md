@@ -13,5 +13,10 @@
 * **[☕️ AboutUsPage](https://github.com/KallosP/AVCInteractiveMap/wiki/AboutUsPage)**
 * **[☕️ Constants](https://github.com/KallosP/AVCInteractiveMap/wiki/Constants)**
 * **[☕️ ContactActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/ContactActivity)**
+* **[☕️ ContactRecyclerAdapter](https://github.com/KallosP/AVCInteractiveMap/wiki/ContactRecyclerAdapter)**
+* **[☕️ FAQActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/FAQActivity)**
+* **[☕️ FAQRecyclerAdapter](https://github.com/KallosP/AVCInteractiveMap/wiki/FAQRecyclerAdapter)**
+* **[☕️ HelpActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/HelpActivity)**
+* **[☕️ HelpItems](https://github.com/KallosP/AVCInteractiveMap/wiki/HelpItems)**
 * **[☕️ MainActivity](https://github.com/KallosP/AVCInteractiveMap/wiki/MainActivity)**
 * **[☕️ MapsFragment](https://github.com/KallosP/AVCInteractiveMap/wiki/MapsFragment)**
