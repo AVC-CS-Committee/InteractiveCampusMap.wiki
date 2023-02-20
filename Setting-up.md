@@ -52,10 +52,10 @@ After the system image has been downloaded, you can click `Finish` and the emula
 
 ## Build the Project
 
-Once a device has been either created or connected (depending if you are using the emualtor or a physical device), you can now build and run the project. To do so, press the green play button in the top right corner (shortcut is `Shift+F10`).
+Once a device has been either created or connected (depends if you are using the emulator or a physical device), you can now build and run the project. To do so, press the green play button in the top right corner (shortcut is `Shift+F10`).
 
 ![Build Project](https://i.imgur.com/jUjUygZ.png)
 
 ## Summary
 
-You've successfuly set up the AVC Interactive Map and are now ready for development and testing! Check out the rest of the **[wiki](https://github.com/KallosP/AVCInteractiveMap/wiki)** to learn more about the file structure of the project, what each class does, and more!
+You've successfully set up the AVC Interactive Map and are now ready for development and testing! Check out the rest of the **[wiki](https://github.com/KallosP/AVCInteractiveMap/wiki)** to learn more about the file structure of the project, what each class does, and more!
