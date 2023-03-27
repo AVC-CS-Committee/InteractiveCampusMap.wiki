@@ -33,7 +33,7 @@ git clone https://github.com/KallosP/AVCInteractiveMap.git AVCInteractiveMap
 * In GitHub Desktop, select `Clone a Repository` and use the following URL: https://github.com/KallosP/AVCInteractiveMap
 * Select the repository and in the main window there should be a button to press called `Open with Android Studio`
     * *Note:* The project will take a while to load, look at the bottom right corner in Android Studio, it should show different Gradle related items being installed/configured. Wait until all installations stop and the project is fully loaded.
-* You should not be able to push/pull code to/from the repo.
+* You should now be able to push/pull code to/from the repo.
 
 ## Setting your API key
 
