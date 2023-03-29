@@ -24,3 +24,5 @@
 * **[☕️ Question](https://github.com/KallosP/AVCInteractiveMap/wiki/Question)**
 * **[☕️ RecyclerAdapter](https://github.com/KallosP/AVCInteractiveMap/wiki/RecyclerAdapter)**
 * **[☕️ TemplateMarkerDescriptions](https://github.com/KallosP/AVCInteractiveMap/wiki/TemplateMarkerDescriptions)**
+
+## [🙏 Acknowledgements](https://github.com/AVC-Computer-Science-Comittee-Projects/InteractiveCampusMap/wiki/Acknowledgments)
