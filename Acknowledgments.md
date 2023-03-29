@@ -9,6 +9,8 @@
 * [How to install Android Studio on Windows 10](https://youtu.be/0zx_eFyHRU0)
 * [How to upload Android Studio project to GitHub](https://youtu.be/GhfJTOu3_SE)
 
+---
+
 ## GitHub Related Tutorials
 
 * [Git/GitHub and GitHub Desktop](https://youtu.be/8Dd7KRpKeaE)
@@ -17,6 +19,8 @@
 * [How to link Android Studio with GitHub](https://medium.com/code-yoga/how-to-link-android-studio-with-github-312037a13b99)
 * [How to clone Android Project from GitHub](https://www.geeksforgeeks.org/how-to-clone-android-project-from-github-in-android-studio/)
 
+---
+
 ## Google Maps API
 
 * [Maps SDK Quickstart](https://developers.google.com/maps/documentation/android-sdk/start)
@@ -24,6 +28,8 @@
 * [Camera and View](https://developers.google.com/maps/documentation/android-sdk/views)
 * [Markers](https://developers.google.com/maps/documentation/android-sdk/marker)
 * [Styling Wizard](https://mapstyle.withgoogle.com/)
+
+---
 
 ## Tutorials
 
