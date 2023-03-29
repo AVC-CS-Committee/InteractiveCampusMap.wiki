@@ -22,15 +22,15 @@ After you have Git installed, you can clone the repository, which means to grab 
 
 ```shell
 # Create a directory for the project
-mkdir AVCInteractiveMap
+mkdir InteractiveCampusMap
 
 # Clone the repo into the directory
-git clone https://github.com/KallosP/AVCInteractiveMap.git AVCInteractiveMap
+git clone https://github.com/AVC-CS-Committee/InteractiveCampusMap.git InteractiveCampusMap
 ```
 
 ### Using GitHub Desktop:
 
-* In GitHub Desktop, select `Clone a Repository` and use the following URL: https://github.com/AVC-Computer-Science-Comittee-Projects/InteractiveCampusMap
+* In GitHub Desktop, select `Clone a Repository` and use the following URL: https://github.com/AVC-CS-Committee/InteractiveCampusMap.git
 * Select the repository and in the main window there should be a button to press called `Open with Android Studio`
     * *Note:* The project will take a while to load, look at the bottom right corner in Android Studio, it should show different Gradle related items being installed/configured. Wait until all installations stop and the project is fully loaded.
 * You should now be able to push/pull code to/from the repo.
