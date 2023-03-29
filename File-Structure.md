@@ -5,6 +5,8 @@
 * **[Res Directory](#res-directory)**
 * **[Android Manifest](#android-manifest)**
 
+---
+
 ## Overview
 
 The general file structure of the project is as follows:
@@ -26,6 +28,8 @@ AVCInteractiveMap (root directory)
 
 In general, you will mostly be working within the `java/com/example/avcinteractivemap` and `res` directories.
 
+---
+
 ## Java Directory
 
 Within `java/com/example/avcinteractivemap` is all the classes related to the application:
@@ -45,6 +49,8 @@ Within `java/com/example/avcinteractivemap` is all the classes related to the ap
 - Question
 - RecyclerAdapter
 - TemplateMarkerDescriptions
+
+---
 
 ## Res Directory
 
@@ -120,6 +126,8 @@ values
 ### xml
 
 The `xml` directory contains some `.xml` files that can be used during the runtime of the app. This is currently not being used in the project.
+
+---
 
 ## Android Manifest
 
